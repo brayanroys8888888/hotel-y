@@ -1,0 +1,896 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hotel-Y — Hôtel bien-être · Douala</title>
+<meta name="description" content="Hotel-Y, hôtel bien-être avenue de l'Indépendance à Douala. Chambres climatisées, jardin, espace bien-être. Réservation directe par WhatsApp, sans commission.">
+<meta name="theme-color" content="#E6ECE4">
+<link rel="canonical" href="https://hotel-y.cm/">
+
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="Hotel-Y">
+<meta property="og:title" content="Hotel-Y — Hôtel bien-être · Douala">
+<meta property="og:description" content="Le bruit s'arrête à la porte. Chambres au frais, jardin au calme, réservation directe.">
+<meta property="og:url" content="https://hotel-y.cm/">
+<meta property="og:image" content="https://hotel-y.cm/assets/cour-piscine.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="1500">
+<meta property="og:image:alt" content="Cour intérieure ombragée de Hotel-Y à Douala">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Hotel-Y — Hôtel bien-être · Douala">
+<meta name="twitter:description" content="Le bruit s'arrête à la porte. Réservation directe par WhatsApp.">
+<meta name="twitter:image" content="https://hotel-y.cm/assets/cour-piscine.jpg">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230E241E'/%3E%3Cpath d='M8 25 V14 a8 8 0 0 1 16 0 V25' stroke='%23E6ECE4' stroke-width='2.2' fill='none'/%3E%3Cpath d='M16 25 V17.5' stroke='%23A8823F' stroke-width='2.2'/%3E%3C/svg%3E">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Hotel",
+  "name": "Hotel-Y",
+  "description": "Hôtel bien-être avenue de l'Indépendance à Douala.",
+  "url": "https://hotel-y.cm/",
+  "image": "https://hotel-y.cm/assets/cour-piscine.jpg",
+  "telephone": "+237691143630",
+  "priceRange": "35000-75000 XAF",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Avenue de l'Indépendance",
+    "addressLocality": "Douala",
+    "addressRegion": "Littoral",
+    "addressCountry": "CM"
+  },
+  "amenityFeature": [
+    { "@type": "LocationFeatureSpecification", "name": "Climatisation", "value": true },
+    { "@type": "LocationFeatureSpecification", "name": "Espace bien-être", "value": true },
+    { "@type": "LocationFeatureSpecification", "name": "Jardin", "value": true },
+    { "@type": "LocationFeatureSpecification", "name": "Wi-Fi", "value": true },
+    { "@type": "LocationFeatureSpecification", "name": "Petit-déjeuner compris", "value": true }
+  ]
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,300;1,9..144,400;1,9..144,500&family=Karla:ital,wght@0,300;0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --limewash:#E6ECE4;
+  --paper:#F1F4EE;
+  --paper-2:#D9E2D7;
+  --forest:#0E241E;
+  --shade:#16302A;
+  --ink:#0A1713;
+  --moss:#3E5C52;
+  --jade:#2F6D5C;
+  --water:#8CBBAB;
+  --brass:#A8823F;
+  --rule:rgba(22,48,42,.13);
+  --rule-2:rgba(22,48,42,.26);
+  --ease:cubic-bezier(.22,.9,.28,1);
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  font-family:'Karla',system-ui,sans-serif;
+  background:var(--limewash);color:var(--shade);
+  line-height:1.66;-webkit-font-smoothing:antialiased;overflow-x:hidden;
+}
+/* faint paper tooth — tactility, almost subliminal */
+body::before{
+  content:"";position:fixed;inset:0;z-index:120;pointer-events:none;opacity:.028;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='170' height='170'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3'/%3E%3C/filter%3E%3Crect width='170' height='170' filter='url(%23g)'/%3E%3C/svg%3E");
+}
+a{color:inherit;text-decoration:none;}
+img,svg{display:block;max-width:100%;}
+button,input,select{font:inherit;color:inherit;}
+.wrap{max-width:1220px;margin:0 auto;padding:0 32px;}
+/* bleed to the viewport's right edge — measured from .wrap, not from the grid column
+   (a plain calc(50% - 50vw) would resolve against the column and overshoot by ~281px) */
+.bleed-r{margin-right:min(-32px, calc((1220px - 100vw) / 2 - 32px));}
+
+h1,h2,h3{font-family:'Fraunces',Georgia,serif;font-weight:400;line-height:1.05;
+  letter-spacing:-.016em;font-variation-settings:"SOFT" 42,"WONK" 1;}
+h1{font-size:clamp(3rem,7vw,5.9rem);}
+h2{font-size:clamp(2.1rem,4.4vw,3.5rem);}
+em{font-style:italic;color:var(--jade);}
+.num{font-variant-numeric:oldstyle-nums;}
+
+.lab{font-family:'Karla',sans-serif;font-size:.69rem;font-weight:600;
+  letter-spacing:.26em;text-transform:uppercase;color:var(--moss);
+  display:inline-flex;align-items:center;gap:12px;}
+.lab::before{content:"";width:22px;height:1px;background:var(--brass);}
+
+.btn{display:inline-flex;align-items:center;gap:10px;padding:16px 28px;border-radius:100px;
+  font-size:.86rem;font-weight:600;letter-spacing:.015em;border:1px solid transparent;cursor:pointer;
+  transition:background .4s var(--ease),color .4s var(--ease),border-color .4s var(--ease),transform .4s var(--ease);}
+.btn-solid{background:var(--shade);color:var(--limewash);}
+.btn-solid:hover{background:var(--jade);transform:translateY(-2px);}
+.btn-line{border-color:var(--rule-2);color:var(--shade);}
+.btn-line:hover{background:var(--shade);color:var(--limewash);border-color:var(--shade);}
+.btn .ar{transition:transform .4s var(--ease);}
+.btn:hover .ar{transform:translateX(4px);}
+
+header{position:sticky;top:0;z-index:60;transition:background .5s var(--ease),box-shadow .5s;}
+header.stuck{background:rgba(230,236,228,.88);backdrop-filter:blur(16px) saturate(120%);
+  box-shadow:0 1px 0 var(--rule);}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;
+  max-width:1220px;margin:0 auto;padding:20px 32px;}
+.brand{display:flex;align-items:center;gap:11px;font-family:'Fraunces',serif;font-size:1.32rem;}
+.brand svg{width:26px;height:26px;}
+.navlinks{display:flex;gap:36px;}
+.navlinks a{font-size:.86rem;font-weight:500;position:relative;padding-bottom:3px;}
+.navlinks a::after{content:"";position:absolute;left:0;bottom:0;height:1px;width:0;
+  background:var(--brass);transition:width .45s var(--ease);}
+.navlinks a:hover::after,.navlinks a.act::after{width:100%;}
+@media(max-width:1000px){.navlinks{display:none;}}
+.burger{display:none;width:26px;height:14px;position:relative;background:none;border:none;z-index:80;}
+.burger i{position:absolute;left:0;right:0;height:1.6px;background:var(--shade);transition:all .45s var(--ease);}
+.burger i:nth-child(1){top:0;} .burger i:nth-child(2){bottom:0;}
+body.menu-open .burger i:nth-child(1){top:6px;transform:rotate(45deg);}
+body.menu-open .burger i:nth-child(2){bottom:6px;transform:rotate(-45deg);}
+@media(max-width:1000px){.burger{display:block;} .nav>.btn{display:none;}}
+.drawer{position:fixed;inset:0;z-index:70;background:var(--paper);
+  display:flex;flex-direction:column;justify-content:center;gap:4px;padding:0 32px;
+  clip-path:circle(0% at calc(100% - 46px) 34px);transition:clip-path .8s var(--ease);}
+body.menu-open .drawer{clip-path:circle(155% at calc(100% - 46px) 34px);}
+.drawer a{font-family:'Fraunces',serif;font-size:2.05rem;padding:13px 0;border-bottom:1px solid var(--rule);}
+.drawer .dcta{border:none;margin-top:28px;font-family:'Karla',sans-serif;font-size:.95rem;
+  font-weight:600;color:var(--jade);}
+
+/* ── HERO ── */
+.hero{padding:44px 0 0;}
+.hero-grid{display:grid;grid-template-columns:.92fr 1.08fr;gap:56px;align-items:center;}
+@media(max-width:1000px){.hero-grid{grid-template-columns:1fr;gap:40px;}}
+.hero h1{margin:24px 0 0;max-width:10ch;}
+.hero .lede{font-size:1.1rem;color:var(--moss);max-width:42ch;margin:28px 0 36px;}
+.hero-actions{display:flex;gap:13px;flex-wrap:wrap;}
+.arch{position:relative;overflow:hidden;background:var(--paper-2);
+  border-radius:300px 300px 16px 16px;aspect-ratio:1/1.16;
+  box-shadow:0 44px 80px -44px rgba(10,23,19,.5);}
+@media(max-width:1000px){
+  .arch{aspect-ratio:4/3.4;border-radius:210px 210px 16px 16px;}
+  .bleed-r{margin-right:0;}
+}
+.arch>img{width:100%;height:100%;object-fit:cover;
+  animation:kb 34s ease-in-out infinite alternate;}
+@keyframes kb{0%{transform:scale(1);}100%{transform:scale(1.075);}}
+/* dappled sunlight — visible because it sits ON the photograph */
+.dapple{position:absolute;inset:-8%;pointer-events:none;mix-blend-mode:soft-light;opacity:.75;
+  background:
+    radial-gradient(52px 78px at 18% 24%, rgba(255,255,255,.85), transparent 68%),
+    radial-gradient(38px 56px at 33% 12%, rgba(255,255,255,.60), transparent 70%),
+    radial-gradient(64px 44px at 70% 30%, rgba(255,255,255,.55), transparent 72%),
+    radial-gradient(44px 70px at 84% 58%, rgba(255,255,255,.50), transparent 70%),
+    radial-gradient(80px 60px at 44% 72%, rgba(255,255,255,.42), transparent 74%),
+    radial-gradient(36px 48px at 62% 88%, rgba(255,255,255,.50), transparent 70%);
+  animation:sway 21s ease-in-out infinite alternate;}
+@keyframes sway{
+  0%{transform:translate3d(0,0,0) scale(1);opacity:.72;}
+  50%{opacity:.5;}
+  100%{transform:translate3d(2.5%,-2%,0) scale(1.06);opacity:.78;}
+}
+
+.facts{margin-top:78px;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);}
+.facts-in{display:grid;grid-template-columns:repeat(4,1fr);}
+@media(max-width:760px){.facts-in{grid-template-columns:repeat(2,1fr);}}
+.fact{padding:28px 26px 28px 0;border-right:1px solid var(--rule);}
+.fact:last-child{border-right:none;}
+@media(max-width:760px){
+  .fact{padding-right:18px;}
+  .fact:nth-child(2n){border-right:none;}
+  .fact:nth-child(1),.fact:nth-child(2){border-bottom:1px solid var(--rule);}
+}
+.fact b{display:block;font-family:'Fraunces',serif;font-size:1.4rem;font-weight:400;margin-bottom:3px;}
+.fact span{font-size:.72rem;letter-spacing:.15em;text-transform:uppercase;color:var(--moss);}
+
+section{padding:112px 0;}
+.head{max-width:660px;margin-bottom:56px;}
+.head h2{margin-top:20px;}
+.head p{color:var(--moss);margin-top:20px;max-width:50ch;}
+.center{margin-left:auto;margin-right:auto;text-align:center;}
+.center .lab{justify-content:center;}
+.center p{margin-left:auto;margin-right:auto;}
+
+/* ── LA MAISON ── */
+.welcome{background:var(--paper);}
+.welcome-grid{display:grid;grid-template-columns:1fr 1.25fr;gap:70px;align-items:start;}
+@media(max-width:900px){.welcome-grid{grid-template-columns:1fr;gap:34px;}}
+.welcome h2{font-size:clamp(1.9rem,3.4vw,2.7rem);}
+.welcome .body p{font-size:1.09rem;color:var(--moss);}
+.welcome .body p+p{margin-top:20px;}
+.welcome .body p:first-of-type::first-letter{
+  font-family:'Fraunces',serif;font-size:4.4rem;line-height:.8;float:left;
+  margin:8px 15px 0 0;color:var(--jade);font-weight:400;}
+.sign{margin-top:32px;padding-top:22px;border-top:1px solid var(--rule);
+  display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;}
+.sign i{font-family:'Fraunces',serif;font-style:italic;font-size:1.4rem;color:var(--shade);}
+.sign span{font-size:.72rem;letter-spacing:.17em;text-transform:uppercase;color:var(--moss);}
+
+/* ── CHAMBRES ── */
+.rooms{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;}
+@media(max-width:940px){.rooms{grid-template-columns:1fr;max-width:520px;margin:0 auto;}}
+.room{background:var(--paper);border:1px solid var(--rule);border-radius:4px 4px 18px 18px;
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .55s var(--ease),box-shadow .55s var(--ease);}
+.room:hover{transform:translateY(-6px);box-shadow:0 34px 56px -34px rgba(10,23,19,.4);}
+.room .shot{aspect-ratio:4/3;background:var(--paper-2);overflow:hidden;}
+.room .shot img{width:100%;height:100%;object-fit:cover;transition:transform 1.3s var(--ease);}
+.room:hover .shot img{transform:scale(1.06);}
+.room .body{padding:28px 26px 30px;display:flex;flex-direction:column;flex:1;}
+.room h3{font-size:1.62rem;}
+.room .kit{list-style:none;margin:16px 0 24px;}
+.room .kit li{font-size:.9rem;color:var(--moss);padding:6px 0;display:flex;gap:10px;}
+.room .kit li::before{content:"";flex:none;width:14px;height:1px;background:var(--brass);margin-top:.85em;}
+.room .price{margin-top:auto;padding-top:18px;border-top:1px solid var(--rule);
+  display:flex;align-items:baseline;justify-content:space-between;gap:10px;}
+.room .price b{font-family:'Fraunces',serif;font-size:1.5rem;font-weight:400;
+  font-variant-numeric:oldstyle-nums;}
+.room .price span{font-size:.7rem;letter-spacing:.15em;text-transform:uppercase;color:var(--moss);}
+
+/* ── BANDEAU ── */
+.band{position:relative;min-height:clamp(360px,54vh,600px);display:flex;align-items:flex-end;
+  overflow:hidden;background:var(--forest);}
+.band>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;
+  transform:scale(1.06);transition:transform 2s var(--ease);}
+.band.on>img{transform:scale(1);}
+.band::after{content:"";position:absolute;inset:0;
+  background:linear-gradient(to top,rgba(10,23,19,.9),rgba(10,23,19,.24) 62%,rgba(10,23,19,.42));}
+.band .inner{position:relative;z-index:2;padding:52px 0;width:100%;}
+.band blockquote{font-family:'Fraunces',serif;font-style:italic;font-weight:300;
+  font-size:clamp(1.6rem,3.6vw,2.8rem);line-height:1.24;color:var(--limewash);max-width:24ch;}
+.band .who{font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;
+  color:var(--water);margin-top:22px;}
+
+/* ── BIEN-ÊTRE ── */
+.well{background:var(--shade);color:var(--limewash);}
+.well h2,.well h3{color:var(--limewash);}
+.well em{color:var(--water);}
+.well .head p,.well .lab{color:#A2B9B0;}
+.well-grid{display:grid;grid-template-columns:1fr 1fr;gap:66px;align-items:center;}
+@media(max-width:940px){.well-grid{grid-template-columns:1fr;gap:44px;}}
+.well-list{list-style:none;border-top:1px solid rgba(230,236,228,.2);}
+.well-list li{padding:21px 0;border-bottom:1px solid rgba(230,236,228,.2);
+  display:flex;justify-content:space-between;gap:18px;align-items:baseline;
+  transition:padding-left .45s var(--ease);}
+.well-list li:hover{padding-left:10px;}
+.well-list h3{font-size:1.22rem;}
+.well-list span{font-size:.79rem;color:#A2B9B0;white-space:nowrap;}
+.stack{position:relative;padding-bottom:64px;padding-right:44px;}
+.stack .p1,.stack .p2{overflow:hidden;background:#1B3A32;border-radius:3px;}
+.stack .p1{aspect-ratio:4/5;box-shadow:0 40px 70px -40px rgba(0,0,0,.7);}
+.stack .p2{position:absolute;right:0;bottom:0;width:47%;aspect-ratio:1;
+  border:6px solid var(--shade);box-shadow:0 30px 50px -30px rgba(0,0,0,.75);}
+.stack img{width:100%;height:100%;object-fit:cover;}
+@media(max-width:520px){.stack{padding-right:0;padding-bottom:0;} .stack .p2{display:none;}}
+
+/* ── RÉSERVER ── */
+.book{background:var(--paper);}
+.composer{display:grid;grid-template-columns:1fr .95fr;border:1px solid var(--rule);
+  border-radius:20px;overflow:hidden;background:var(--limewash);
+  box-shadow:0 40px 70px -50px rgba(10,23,19,.45);}
+@media(max-width:900px){.composer{grid-template-columns:1fr;}}
+.form-side{padding:38px 38px 34px;}
+.field{margin-bottom:19px;}
+.field label{display:block;font-size:.69rem;font-weight:600;letter-spacing:.17em;
+  text-transform:uppercase;color:var(--moss);margin-bottom:8px;}
+.field input,.field select{width:100%;padding:14px 16px;border:1px solid var(--rule-2);
+  border-radius:11px;background:var(--paper);font-size:.96rem;
+  transition:border-color .3s,box-shadow .3s;}
+.field input:focus,.field select:focus{outline:none;border-color:var(--jade);
+  box-shadow:0 0 0 3px rgba(47,109,92,.15);}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:15px;}
+.preview-side{padding:38px;background:var(--forest);color:var(--limewash);
+  display:flex;flex-direction:column;}
+.preview-side .lab{color:#A2B9B0;}
+.bubble{margin-top:22px;background:#1C4038;border-radius:16px 16px 16px 5px;
+  padding:20px 22px;font-size:.93rem;line-height:1.72;white-space:pre-wrap;flex:1;
+  border:1px solid rgba(230,236,228,.15);}
+.bubble .ph{color:#7E9C93;}
+.send{margin-top:22px;width:100%;justify-content:center;background:var(--water);
+  color:var(--ink);border:none;font-weight:600;}
+.send:hover{background:#A5CDBF;transform:translateY(-2px);}
+.book-note{margin-top:20px;font-size:.85rem;color:var(--moss);text-align:center;}
+
+/* ── GALERIE ── */
+.gal{display:grid;grid-template-columns:repeat(4,1fr);gap:15px;}
+.gal figure{margin:0;border-radius:3px;overflow:hidden;background:var(--paper-2);aspect-ratio:1;}
+.gal figure:first-child{grid-column:span 2;grid-row:span 2;}
+.gal img{width:100%;height:100%;object-fit:cover;transition:transform 1.3s var(--ease);}
+.gal figure:hover img{transform:scale(1.07);}
+@media(max-width:760px){.gal{grid-template-columns:repeat(2,1fr);}
+  .gal figure:first-child{grid-column:span 2;grid-row:auto;}}
+
+/* ── NOTE ── */
+.rate{margin-top:80px;padding:44px 48px;background:var(--paper);
+  border:1px solid var(--rule);border-radius:4px 4px 20px 20px;
+  display:grid;grid-template-columns:auto 1fr;gap:48px;align-items:center;}
+@media(max-width:820px){.rate{grid-template-columns:1fr;gap:26px;padding:34px 28px;text-align:center;}}
+.rate-score{display:flex;flex-direction:column;gap:10px;align-items:flex-start;}
+@media(max-width:820px){.rate-score{align-items:center;}}
+.rate .score{font-family:'Fraunces',serif;font-size:4rem;line-height:.9;}
+.rate .stars{display:flex;gap:5px;}
+.rate .stars svg{width:19px;height:19px;}
+.rate .meta{font-size:.76rem;letter-spacing:.16em;text-transform:uppercase;color:var(--moss);}
+.rate-word{font-family:'Fraunces',serif;font-style:italic;font-weight:300;
+  font-size:clamp(1.15rem,2.2vw,1.6rem);line-height:1.4;color:var(--shade);
+  border-left:1px solid var(--rule-2);padding-left:44px;max-width:34ch;}
+@media(max-width:820px){.rate-word{border-left:none;padding-left:0;
+  border-top:1px solid var(--rule-2);padding-top:24px;max-width:none;}}
+
+/* ── ACCÈS ── */
+.access-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;}
+@media(max-width:840px){.access-grid{grid-template-columns:1fr;gap:36px;}}
+.access dl{border-top:1px solid var(--rule);}
+.access dl>div{padding:18px 0;border-bottom:1px solid var(--rule);
+  display:grid;grid-template-columns:140px 1fr;gap:16px;}
+@media(max-width:520px){.access dl>div{grid-template-columns:1fr;gap:3px;}}
+.access dt{font-size:.69rem;font-weight:600;letter-spacing:.17em;text-transform:uppercase;color:var(--moss);}
+.access dd{font-size:.98rem;font-variant-numeric:tabular-nums;}
+
+/* ── QUESTIONS ── */
+.faq-grid{display:grid;grid-template-columns:.78fr 1.22fr;gap:70px;align-items:start;}
+@media(max-width:920px){.faq-grid{grid-template-columns:1fr;gap:40px;}}
+.faq-side{position:sticky;top:112px;}
+@media(max-width:920px){.faq-side{position:static;}}
+.ask{margin-top:36px;padding:26px 26px 28px;background:var(--paper);
+  border:1px solid var(--rule);border-radius:4px 4px 16px 16px;}
+.ask p{font-family:'Fraunces',serif;font-size:1.15rem;margin-bottom:16px;}
+.faq{border-top:1px solid var(--rule);}
+.faq-item{border-bottom:1px solid var(--rule);}
+.faq-q{width:100%;display:flex;justify-content:space-between;align-items:center;gap:24px;
+  padding:27px 2px;text-align:left;background:none;border:none;transition:color .35s;}
+.faq-q h3{font-size:1.16rem;font-weight:400;}
+.faq-q:hover{color:var(--jade);}
+.faq-q .pm{position:relative;width:14px;height:14px;flex-shrink:0;}
+.faq-q .pm::before,.faq-q .pm::after{content:"";position:absolute;background:var(--brass);
+  transition:transform .5s var(--ease);}
+.faq-q .pm::before{left:0;right:0;top:6.5px;height:1.6px;}
+.faq-q .pm::after{top:0;bottom:0;left:6.2px;width:1.6px;}
+.faq-item.open .pm::after{transform:scaleY(0);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .55s var(--ease);}
+.faq-a p{color:var(--moss);font-size:.96rem;max-width:58ch;padding:0 2px 27px;}
+
+/* ── CLÔTURE ── */
+.close{background:var(--forest);color:var(--limewash);text-align:center;padding:130px 0;}
+.close h2{color:var(--limewash);max-width:14ch;margin:22px auto 20px;}
+.close em{color:var(--water);}
+.close p{color:#A2B9B0;max-width:40ch;margin:0 auto 34px;}
+.close .lab{color:#A2B9B0;justify-content:center;}
+.close .btn-line{border-color:rgba(230,236,228,.32);color:var(--limewash);}
+.close .btn-line:hover{background:var(--limewash);color:var(--forest);border-color:var(--limewash);}
+.close .btn-solid{background:var(--water);color:var(--ink);}
+.close .btn-solid:hover{background:#A5CDBF;}
+.close-actions{display:flex;gap:13px;justify-content:center;flex-wrap:wrap;}
+
+/* ── FOOTER ── */
+footer{background:var(--ink);color:#8FA79E;padding:64px 0 28px;}
+.f-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:44px;margin-bottom:48px;}
+@media(max-width:760px){.f-grid{grid-template-columns:1fr;gap:32px;}}
+footer h4{font-size:.7rem;font-weight:600;letter-spacing:.22em;text-transform:uppercase;
+  color:var(--limewash);margin-bottom:16px;}
+footer .brand{color:var(--limewash);margin-bottom:14px;}
+footer p{font-size:.9rem;max-width:32ch;}
+footer ul{list-style:none;}
+footer li{margin-bottom:10px;font-size:.9rem;}
+footer li a:hover{color:var(--water);}
+.f-bot{border-top:1px solid rgba(230,236,228,.12);padding-top:24px;
+  display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
+  font-size:.72rem;letter-spacing:.13em;text-transform:uppercase;color:#5C736B;}
+
+.rv{opacity:0;transform:translateY(24px);
+  transition:opacity .9s var(--ease),transform .9s var(--ease);}
+.rv.on{opacity:1;transform:none;}
+.d1{transition-delay:.1s;} .d2{transition-delay:.2s;} .d3{transition-delay:.3s;}
+:focus-visible{outline:2px solid var(--jade);outline-offset:3px;}
+
+@media (prefers-reduced-motion: reduce){
+  *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;
+    transition-duration:.001ms!important;}
+  .rv{opacity:1;transform:none;}
+  .band>img{transform:none;}
+  html{scroll-behavior:auto;}
+}
+</style>
+</head>
+<body>
+
+<header id="hd">
+  <nav class="nav">
+    <a class="brand" href="#top">
+      <svg viewBox="0 0 32 32" fill="none" aria-hidden="true">
+        <path d="M8 25 V14 a8 8 0 0 1 16 0 V25" stroke="#16302A" stroke-width="2" fill="none"/>
+        <path d="M16 25 V17.5" stroke="#A8823F" stroke-width="2"/>
+      </svg>
+      Hotel-Y
+    </a>
+    <div class="navlinks">
+      <a href="#maison" data-nav="maison">La maison</a>
+      <a href="#chambres" data-nav="chambres">Chambres</a>
+      <a href="#bien-etre" data-nav="bien-etre">Bien-être</a>
+      <a href="#reserver" data-nav="reserver">Réserver</a>
+      <a href="#acces" data-nav="acces">Accès</a>
+    </div>
+    <a class="btn btn-solid" href="#reserver">Réserver en direct <span class="ar">→</span></a>
+    <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false"><i></i><i></i></button>
+  </nav>
+</header>
+
+<div class="drawer" id="drawer">
+  <a href="#maison">La maison</a>
+  <a href="#chambres">Chambres</a>
+  <a href="#bien-etre">Bien-être</a>
+  <a href="#reserver">Réserver</a>
+  <a href="#acces">Accès</a>
+  <a class="dcta" href="https://wa.me/237691143630" target="_blank" rel="noopener">Écrire sur WhatsApp →</a>
+</div>
+
+<!-- ══ HERO ══ -->
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="lab rv">Hôtel bien-être · Douala</span>
+      <h1 class="rv d1">Le bruit s'arrête <em>à la porte.</em></h1>
+      <p class="lede rv d2">Sur l'avenue de l'Indépendance, au milieu du mouvement de Douala,
+        Hotel-Y garde ses chambres au frais et son jardin au calme.</p>
+      <div class="hero-actions rv d3">
+        <a class="btn btn-solid" href="#reserver">Réserver en direct <span class="ar">→</span></a>
+        <a class="btn btn-line" href="tel:+237691143630">+237 691 14 36 30</a>
+      </div>
+    </div>
+    <div class="arch bleed-r rv d2">
+      <img src="assets/cour-piscine.jpg" alt="Cour intérieure ombragée de Hotel-Y" width="1200" height="1400" loading="eager" decoding="async">
+      <div class="dapple"></div>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <div class="facts">
+      <div class="facts-in">
+        <div class="fact"><b>Av. de l'Indépendance</b><span>Douala</span></div>
+        <div class="fact"><b>Climatisation</b><span>Toutes les chambres</span></div>
+        <div class="fact"><b>Espace bien-être</b><span>Sur place</span></div>
+        <div class="fact"><b>Sans commission</b><span>Réservation directe</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ LA MAISON ══ -->
+<section class="welcome" id="maison">
+  <div class="wrap welcome-grid">
+    <div class="rv">
+      <span class="lab">La maison</span>
+      <h2 style="margin-top:20px;">Une adresse <em>à l'abri</em> de la ville.</h2>
+    </div>
+    <div class="body rv d1">
+      <p>Douala ne s'arrête jamais. L'avenue de l'Indépendance non plus : les klaxons, la chaleur,
+        la poussière du milieu de journée. C'est précisément pour cela que l'hôtel est bâti autour
+        de sa cour, et non le long de la rue.</p>
+      <p>Les chambres donnent sur le jardin. L'entrée se fait par la cour, à l'écart de la
+        circulation. Le petit-déjeuner est servi sous le ventilateur, avant que la chaleur ne
+        monte. Rien d'extraordinaire — simplement un endroit où la ville attend dehors.</p>
+      <div class="sign">
+        <i>La réception</i>
+        <span>Hotel-Y · Douala</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ CHAMBRES ══ -->
+<section id="chambres">
+  <div class="wrap">
+    <div class="head rv">
+      <span class="lab">Chambres</span>
+      <h2>Trois façons de <em>bien dormir</em> à Douala.</h2>
+      <p>Toutes climatisées, toutes sur l'arrière du bâtiment. Le petit-déjeuner est compris dans chaque formule.</p>
+    </div>
+    <div class="rooms">
+      <article class="room rv">
+        <div class="shot"><img src="assets/chambre-confort.jpg" alt="Chambre Confort" width="800" height="600" loading="lazy" decoding="async"></div>
+        <div class="body">
+          <h3>Confort</h3>
+          <ul class="kit">
+            <li>Lit double, 18 m²</li>
+            <li>Climatisation et ventilateur</li>
+            <li>Douche, eau chaude</li>
+            <li>Wi-Fi et télévision</li>
+          </ul>
+          <div class="price"><b>35 000 FCFA</b><span>la nuit</span></div>
+        </div>
+      </article>
+      <article class="room rv d1">
+        <div class="shot"><img src="assets/chambre-superieure.jpg" alt="Chambre Supérieure" width="800" height="600" loading="lazy" decoding="async"></div>
+        <div class="body">
+          <h3>Supérieure</h3>
+          <ul class="kit">
+            <li>Grand lit, 26 m²</li>
+            <li>Coin bureau</li>
+            <li>Baignoire ou douche</li>
+            <li>Vue sur le jardin</li>
+          </ul>
+          <div class="price"><b>48 000 FCFA</b><span>la nuit</span></div>
+        </div>
+      </article>
+      <article class="room rv d2">
+        <div class="shot"><img src="assets/suite.jpg" alt="Suite" width="800" height="600" loading="lazy" decoding="async"></div>
+        <div class="body">
+          <h3>Suite</h3>
+          <ul class="kit">
+            <li>Chambre et salon séparés, 40 m²</li>
+            <li>Deux climatiseurs</li>
+            <li>Baignoire</li>
+            <li>Accès bien-être compris</li>
+          </ul>
+          <div class="price"><b>75 000 FCFA</b><span>la nuit</span></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ══ BANDEAU ══ -->
+<div class="band rv" id="bandeau">
+  <img src="assets/facade-nuit.jpg" alt="L'entrée de Hotel-Y à la tombée du jour" width="2000" height="1100" loading="lazy" decoding="async">
+  <div class="inner">
+    <div class="wrap">
+      <blockquote>On vient pour une nuit, on repart en ayant dormi.</blockquote>
+      <div class="who">Ce que nous entendons le plus souvent</div>
+    </div>
+  </div>
+</div>
+
+<!-- ══ BIEN-ÊTRE ══ -->
+<section class="well" id="bien-etre">
+  <div class="wrap well-grid">
+    <div>
+      <div class="head rv" style="margin-bottom:36px;">
+        <span class="lab">Bien-être</span>
+        <h2>Se poser, <em>vraiment.</em></h2>
+        <p>Un hôtel bien-être, ce n'est pas une salle de sport en plus. C'est un endroit où l'on peut ne rien faire sans être dérangé.</p>
+      </div>
+      <ul class="well-list rv d1">
+        <li><h3>Massage relaxant</h3><span>45 min</span></li>
+        <li><h3>Massage en profondeur</h3><span>60 min</span></li>
+        <li><h3>Sauna</h3><span>Sur réservation</span></li>
+        <li><h3>Jardin et transats</h3><span>Accès libre</span></li>
+      </ul>
+    </div>
+    <div class="stack rv d2">
+      <div class="p1"><img src="assets/bien-etre.jpg" alt="Espace bien-être de Hotel-Y" width="1000" height="1250" loading="lazy" decoding="async"></div>
+      <div class="p2"><img src="assets/restaurant.jpg" alt="Terrasse du petit-déjeuner" width="600" height="600" loading="lazy" decoding="async"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ RÉSERVER ══ -->
+<section class="book" id="reserver">
+  <div class="wrap">
+    <div class="head rv" style="max-width:680px;">
+      <span class="lab">Réserver</span>
+      <h2>Écrivez-nous, <em>on vous répond.</em></h2>
+      <p>Pas de compte à créer, pas de carte à saisir. Remplissez les champs, le message part sur WhatsApp et nous confirmons la disponibilité.</p>
+    </div>
+
+    <div class="composer rv d1">
+      <div class="form-side">
+        <div class="field">
+          <label for="arrivee">Date d'arrivée</label>
+          <input type="date" id="arrivee">
+        </div>
+        <div class="row2">
+          <div class="field">
+            <label for="nuits">Nuits</label>
+            <input type="number" id="nuits" min="1" max="60" value="2">
+          </div>
+          <div class="field">
+            <label for="pers">Personnes</label>
+            <input type="number" id="pers" min="1" max="12" value="2">
+          </div>
+        </div>
+        <div class="field">
+          <label for="chambre">Chambre</label>
+          <select id="chambre">
+            <option>Confort</option>
+            <option>Supérieure</option>
+            <option>Suite</option>
+            <option>Je ne sais pas encore</option>
+          </select>
+        </div>
+        <div class="field" style="margin-bottom:0;">
+          <label for="nom">Votre nom</label>
+          <input type="text" id="nom" placeholder="Ex. Marie Ndongo" autocomplete="name">
+        </div>
+      </div>
+
+      <div class="preview-side">
+        <span class="lab">Votre message</span>
+        <div class="bubble" id="apercu"></div>
+        <button class="btn send" id="envoyer" type="button">Ouvrir WhatsApp <span class="ar">→</span></button>
+      </div>
+    </div>
+    <p class="book-note">En réservant en direct, vous payez le tarif de l'hôtel, sans commission d'intermédiaire.</p>
+  </div>
+</section>
+
+<!-- ══ GALERIE + NOTE ══ -->
+<section>
+  <div class="wrap">
+    <div class="head rv center">
+      <span class="lab">En images</span>
+      <h2>L'hôtel <em>en quelques vues.</em></h2>
+    </div>
+    <div class="gal rv d1">
+      <figure><img src="assets/suite.jpg" alt="La suite" width="900" height="900" loading="lazy" decoding="async"></figure>
+      <figure><img src="assets/chambre-superieure.jpg" alt="Chambre supérieure" width="600" height="600" loading="lazy" decoding="async"></figure>
+      <figure><img src="assets/bien-etre.jpg" alt="Espace bien-être" width="600" height="600" loading="lazy" decoding="async"></figure>
+      <figure><img src="assets/restaurant.jpg" alt="Terrasse du petit-déjeuner" width="600" height="600" loading="lazy" decoding="async"></figure>
+      <figure><img src="assets/detail-petit-dejeuner.jpg" alt="Plateau du petit-déjeuner" width="600" height="600" loading="lazy" decoding="async"></figure>
+    </div>
+
+    <div class="rate rv d2">
+      <div class="rate-score">
+        <span class="score num">4,0</span>
+        <span class="stars" role="img" aria-label="4 étoiles sur 5">
+          <svg viewBox="0 0 20 20" fill="#A8823F"><path d="M10 1.6l2.5 5.3 5.6.7-4.1 3.9 1 5.6L10 14.4l-5 2.7 1-5.6L1.9 7.6l5.6-.7z"/></svg>
+          <svg viewBox="0 0 20 20" fill="#A8823F"><path d="M10 1.6l2.5 5.3 5.6.7-4.1 3.9 1 5.6L10 14.4l-5 2.7 1-5.6L1.9 7.6l5.6-.7z"/></svg>
+          <svg viewBox="0 0 20 20" fill="#A8823F"><path d="M10 1.6l2.5 5.3 5.6.7-4.1 3.9 1 5.6L10 14.4l-5 2.7 1-5.6L1.9 7.6l5.6-.7z"/></svg>
+          <svg viewBox="0 0 20 20" fill="#A8823F"><path d="M10 1.6l2.5 5.3 5.6.7-4.1 3.9 1 5.6L10 14.4l-5 2.7 1-5.6L1.9 7.6l5.6-.7z"/></svg>
+          <svg viewBox="0 0 20 20" fill="none" stroke="#A8823F" stroke-width="1.4"><path d="M10 2.4l2.3 4.8 5.1.6-3.8 3.6.9 5.1L10 14l-4.5 2.5.9-5.1L2.6 7.8l5.1-.6z"/></svg>
+        </span>
+        <span class="meta">sur <span class="num">83</span> avis Google</span>
+      </div>
+      <p class="rate-word">Ce qui revient le plus souvent dans les avis : le calme des chambres
+        malgré l'avenue, et l'accueil à l'arrivée.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ══ ACCÈS ══ -->
+<section id="acces" style="background:var(--paper);">
+  <div class="wrap access access-grid">
+    <div class="rv">
+      <span class="lab">Accès</span>
+      <h2 style="margin-top:20px;">Nous <em>trouver.</em></h2>
+      <p style="color:var(--moss);margin-top:20px;max-width:42ch;">
+        L'hôtel donne sur l'avenue de l'Indépendance. L'entrée se fait par la cour, à l'écart de la circulation.</p>
+      <div class="hero-actions" style="margin-top:30px;">
+        <a class="btn btn-solid" href="https://wa.me/237691143630" target="_blank" rel="noopener">Écrire sur WhatsApp <span class="ar">→</span></a>
+      </div>
+    </div>
+    <div class="rv d1">
+      <dl>
+        <div><dt>Adresse</dt><dd>Avenue de l'Indépendance, Douala, Cameroun</dd></div>
+        <div><dt>Téléphone</dt><dd><a href="tel:+237691143630">+237 691 14 36 30</a></dd></div>
+        <div><dt>Arrivée</dt><dd>À partir de 13 h</dd></div>
+        <div><dt>Départ</dt><dd>Jusqu'à 11 h</dd></div>
+        <div><dt>Petit-déjeuner</dt><dd>Compris, servi de 6 h 30 à 10 h</dd></div>
+        <div><dt>Paiement</dt><dd>Espèces et Mobile Money</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<!-- ══ QUESTIONS ══ -->
+<section id="questions">
+  <div class="wrap faq-grid">
+    <div class="faq-side">
+      <div class="head rv" style="margin-bottom:0;">
+        <span class="lab">Questions</span>
+        <h2>Ce qu'on nous demande <em>souvent.</em></h2>
+      </div>
+      <div class="ask rv d1">
+        <p>Une question qui n'est pas ici ?</p>
+        <a class="btn btn-line" href="https://wa.me/237691143630" target="_blank" rel="noopener">Nous écrire <span class="ar">→</span></a>
+      </div>
+    </div>
+
+    <div class="faq rv d1">
+      <div class="faq-item">
+        <button class="faq-q"><h3>Faut-il payer d'avance ?</h3><span class="pm"></span></button>
+        <div class="faq-a"><p>Non. Vous réglez sur place à l'arrivée, en espèces ou par Mobile Money. Nous demandons simplement de prévenir si vous ne venez plus.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q"><h3>Le petit-déjeuner est-il compris ?</h3><span class="pm"></span></button>
+        <div class="faq-a"><p>Oui, dans toutes les chambres. Il est servi de 6 h 30 à 10 h. Si vous partez plus tôt, prévenez la veille et nous préparons quelque chose à emporter.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q"><h3>Est-ce calme malgré l'avenue ?</h3><span class="pm"></span></button>
+        <div class="faq-a"><p>Les chambres donnent sur l'arrière et la cour, pas sur la rue. C'est la raison pour laquelle l'entrée se fait par le jardin.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q"><h3>Le bien-être est-il réservé aux clients ?</h3><span class="pm"></span></button>
+        <div class="faq-a"><p>Le jardin et les transats sont réservés aux personnes qui séjournent. Les massages et le sauna sont accessibles à tous, sur rendez-vous.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q"><h3>Pouvez-vous accueillir une arrivée tardive ?</h3><span class="pm"></span></button>
+        <div class="faq-a"><p>Oui, la réception reste joignable. Prévenez-nous par WhatsApp dans la journée pour que quelqu'un vous attende à la porte.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q"><h3>Pourquoi réserver ici plutôt que sur un site de réservation ?</h3><span class="pm"></span></button>
+        <div class="faq-a"><p>Parce qu'aucune commission ne s'ajoute au tarif, et que vous parlez directement à la réception. Pour une demande particulière — arrivée tardive, lit d'appoint, séjour long — c'est plus simple.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ CLÔTURE ══ -->
+<section class="close">
+  <div class="wrap">
+    <span class="lab rv">Votre séjour</span>
+    <h2 class="rv d1">Une chambre <em>fraîche</em> vous attend.</h2>
+    <p class="rv d2">Dites-nous vos dates, nous confirmons dans la journée.</p>
+    <div class="close-actions rv d3">
+      <a class="btn btn-solid" href="#reserver">Réserver en direct <span class="ar">→</span></a>
+      <a class="btn btn-line" href="tel:+237691143630">+237 691 14 36 30</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="f-grid">
+      <div>
+        <div class="brand">
+          <svg viewBox="0 0 32 32" fill="none" aria-hidden="true">
+            <path d="M8 25 V14 a8 8 0 0 1 16 0 V25" stroke="#E6ECE4" stroke-width="2" fill="none"/>
+            <path d="M16 25 V17.5" stroke="#A8823F" stroke-width="2"/>
+          </svg>
+          Hotel-Y
+        </div>
+        <p>Hôtel bien-être, avenue de l'Indépendance, Douala. Chambres climatisées, jardin et espace bien-être.</p>
+      </div>
+      <div><h4>Contact</h4><ul>
+        <li><a href="tel:+237691143630">+237 691 14 36 30</a></li>
+        <li><a href="https://wa.me/237691143630" target="_blank" rel="noopener">WhatsApp</a></li>
+        <li>Douala, Cameroun</li>
+      </ul></div>
+      <div><h4>L'hôtel</h4><ul>
+        <li><a href="#maison">La maison</a></li>
+        <li><a href="#chambres">Chambres</a></li>
+        <li><a href="#bien-etre">Bien-être</a></li>
+        <li><a href="#reserver">Réserver</a></li>
+      </ul></div>
+    </div>
+    <div class="f-bot">
+      <span>© Hotel-Y — Douala, Cameroun</span>
+      <span>Maquette de site · proposition</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var hd = document.getElementById('hd');
+  var onScroll = function(){ hd.classList.toggle('stuck', window.scrollY > 20); };
+  onScroll(); window.addEventListener('scroll', onScroll, {passive:true});
+
+  var burger = document.getElementById('burger'), drawer = document.getElementById('drawer');
+  function setMenu(open){
+    document.body.classList.toggle('menu-open', open);
+    document.body.style.overflow = open ? 'hidden' : '';
+    burger.setAttribute('aria-expanded', open);
+  }
+  burger.addEventListener('click', function(){
+    setMenu(!document.body.classList.contains('menu-open'));
+  });
+  drawer.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){ setMenu(false); });
+  });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') setMenu(false); });
+
+  /* threshold 0 so tall blocks always fire, whatever the viewport */
+  var io = new IntersectionObserver(function(es){
+    es.forEach(function(e){
+      if(e.isIntersecting){ e.target.classList.add('on'); io.unobserve(e.target); }
+    });
+  }, {threshold:0, rootMargin:'0px 0px -70px 0px'});
+  document.querySelectorAll('.rv').forEach(function(el){ io.observe(el); });
+
+  var items = [].slice.call(document.querySelectorAll('.faq-item'));
+  items.forEach(function(item){
+    var q = item.querySelector('.faq-q'), a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.contains('open');
+      items.forEach(function(o){
+        o.classList.remove('open'); o.querySelector('.faq-a').style.maxHeight = null;
+      });
+      if(!open){ item.classList.add('open'); a.style.maxHeight = a.scrollHeight + 'px'; }
+    });
+  });
+
+  /* active nav link — position based, reliable at any viewport height */
+  var navLinks = [].slice.call(document.querySelectorAll('.navlinks a'));
+  var secs = navLinks.map(function(a){
+    return {link:a, el:document.getElementById(a.getAttribute('data-nav'))};
+  }).filter(function(s){ return s.el; });
+  var ticking = false;
+  function setActive(){
+    ticking = false;
+    if(!secs.length) return;
+    var line = window.scrollY + window.innerHeight * 0.35, cur = secs[0].link;
+    secs.forEach(function(s){
+      if(s.el.getBoundingClientRect().top + window.scrollY <= line){ cur = s.link; }
+    });
+    navLinks.forEach(function(a){ a.classList.toggle('act', a === cur); });
+  }
+  function queue(){ if(!ticking){ ticking = true; requestAnimationFrame(setActive); } }
+  setActive();
+  window.addEventListener('scroll', queue, {passive:true});
+  window.addEventListener('resize', queue);
+
+  /* ── booking composer ── */
+  var NUM = '237691143630';
+  var arrivee = document.getElementById('arrivee'),
+      nuits   = document.getElementById('nuits'),
+      pers    = document.getElementById('pers'),
+      chambre = document.getElementById('chambre'),
+      nom     = document.getElementById('nom'),
+      apercu  = document.getElementById('apercu'),
+      envoyer = document.getElementById('envoyer');
+
+  function pad(n){ return (n < 10 ? '0' : '') + n; }
+  function iso(d){ return d.getFullYear() + '-' + pad(d.getMonth()+1) + '-' + pad(d.getDate()); }
+  var today = new Date();
+  arrivee.min = iso(today);
+  arrivee.value = iso(new Date(today.getTime() + 86400000));
+
+  function jolieDate(v){
+    if(!v) return null;
+    var p = v.split('-');
+    var d = new Date(+p[0], +p[1]-1, +p[2]);
+    if(isNaN(d.getTime())) return null;
+    return d.toLocaleDateString('fr-FR', {weekday:'long', day:'numeric', month:'long', year:'numeric'});
+  }
+
+  function construire(){
+    var d = jolieDate(arrivee.value);
+    var n = Math.max(1, parseInt(nuits.value, 10) || 1);
+    var p = Math.max(1, parseInt(pers.value, 10) || 1);
+    var c = chambre.value;
+    var qui = (nom.value || '').trim();
+
+    var l = [];
+    l.push('Bonjour Hotel-Y,');
+    l.push('');
+    l.push(d ? ('Je souhaite réserver à partir du ' + d + '.')
+             : 'Je souhaite réserver une chambre.');
+    l.push('Durée : ' + n + (n > 1 ? ' nuits' : ' nuit'));
+    l.push('Personnes : ' + p);
+    l.push('Chambre : ' + (c === 'Je ne sais pas encore' ? 'à conseiller' : c));
+    l.push('');
+    l.push(qui ? ('Merci de me confirmer la disponibilité.\n' + qui)
+               : 'Merci de me confirmer la disponibilité.');
+    return {texte: l.join('\n'), complet: !!qui};
+  }
+
+  function rafraichir(){
+    var r = construire();
+    apercu.textContent = r.texte;
+    if(!r.complet){
+      var s = document.createElement('span');
+      s.className = 'ph';
+      s.textContent = '\n[votre nom]';
+      apercu.appendChild(s);
+    }
+  }
+
+  [arrivee, nuits, pers, chambre, nom].forEach(function(el){
+    el.addEventListener('input', rafraichir);
+    el.addEventListener('change', rafraichir);
+  });
+  rafraichir();
+
+  envoyer.addEventListener('click', function(){
+    if(!(nom.value || '').trim()){ nom.focus(); return; }
+    window.open('https://wa.me/' + NUM + '?text=' + encodeURIComponent(construire().texte),
+                '_blank', 'noopener');
+  });
+})();
+</script>
+
+</body>
+</html>
